@@ -1,0 +1,1555 @@
+{
+  "actualizado_utc": "2026-12-26T20:03:37.240115+00:00",
+  "fuente": {
+    "titulo": "Enero - noviembre 2026 (Fuero común - Delitos). Incidencia delictiva municipal",
+    "archivo_csv": "RNID-Delitos_Municipal-2026-nov2026.csv",
+    "url_pagina": "https://www.gob.mx/sesnsp/acciones-y-programas/datos-abiertos-de-incidencia-delictiva"
+  },
+  "periodo": {
+    "anio": 2026,
+    "ultimo_mes_num": 11,
+    "ultimo_mes": "Noviembre",
+    "mes_anterior_anio": 2026,
+    "mes_anterior": "Octubre",
+    "rango_acumulado": "Enero - Noviembre 2026"
+  },
+  "top_n": 10,
+  "municipios": [
+    {
+      "clave": "08037",
+      "nombre": "Juárez",
+      "ultimo_mes": {
+        "total": 2313,
+        "total_mes_anterior": 2403,
+        "variacion_pct": -3.7,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 386,
+            "porcentaje": 16.7,
+            "mes_anterior": 503,
+            "variacion_pct": -23.3,
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 386
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Fraude",
+            "tipo": "Fraude",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 385,
+            "porcentaje": 16.6,
+            "mes_anterior": 225,
+            "variacion_pct": 71.1,
+            "modalidades": [
+              {
+                "nombre": "Fraude",
+                "cantidad": 385
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 310,
+            "porcentaje": 13.4,
+            "mes_anterior": 301,
+            "variacion_pct": 3.0,
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 310
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Lesiones dolosas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 145,
+            "porcentaje": 6.3,
+            "mes_anterior": 144,
+            "variacion_pct": 0.7,
+            "modalidades": [
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 127
+              },
+              {
+                "nombre": "Con arma de fuego",
+                "cantidad": 11
+              },
+              {
+                "nombre": "Con arma blanca",
+                "cantidad": 7
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Narcomenudeo posesión simple",
+            "tipo": "Narcomenudeo",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 123,
+            "porcentaje": 5.3,
+            "mes_anterior": 168,
+            "variacion_pct": -26.8,
+            "modalidades": [
+              {
+                "nombre": "Narcomenudeo posesión simple",
+                "cantidad": 123
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Otros delitos del Fuero Común",
+            "tipo": "Otros delitos del Fuero Común",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 115,
+            "porcentaje": 5.0,
+            "mes_anterior": 133,
+            "variacion_pct": -13.5,
+            "modalidades": [
+              {
+                "nombre": "Otros delitos del Fuero Común",
+                "cantidad": 115
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Amenazas",
+            "tipo": "Amenazas",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 110,
+            "porcentaje": 4.8,
+            "mes_anterior": 111,
+            "variacion_pct": -0.9,
+            "modalidades": [
+              {
+                "nombre": "Amenazas",
+                "cantidad": 110
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Abuso de confianza",
+            "tipo": "Abuso de confianza",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 82,
+            "porcentaje": 3.5,
+            "mes_anterior": 55,
+            "variacion_pct": 49.1,
+            "modalidades": [
+              {
+                "nombre": "Abuso de confianza",
+                "cantidad": 82
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Robo de vehículo automotor - Coche de 4 ruedas",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 74,
+            "porcentaje": 3.2,
+            "mes_anterior": 91,
+            "variacion_pct": -18.7,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 69
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 5
+              }
+            ]
+          },
+          {
+            "puesto": 10,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 65,
+            "porcentaje": 2.8,
+            "mes_anterior": 70,
+            "variacion_pct": -7.1,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 59
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 6
+              }
+            ]
+          }
+        ]
+      },
+      "acumulado": {
+        "total": 28348,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 5870,
+            "porcentaje": 20.7,
+            "serie_mensual": [
+              412,
+              469,
+              604,
+              509,
+              575,
+              601,
+              635,
+              625,
+              551,
+              503,
+              386
+            ],
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 5870
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 3256,
+            "porcentaje": 11.5,
+            "serie_mensual": [
+              254,
+              245,
+              327,
+              281,
+              302,
+              319,
+              306,
+              328,
+              283,
+              301,
+              310
+            ],
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 3256
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Fraude",
+            "tipo": "Fraude",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 2775,
+            "porcentaje": 9.8,
+            "serie_mensual": [
+              221,
+              207,
+              245,
+              242,
+              305,
+              224,
+              238,
+              293,
+              190,
+              225,
+              385
+            ],
+            "modalidades": [
+              {
+                "nombre": "Fraude",
+                "cantidad": 2775
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Narcomenudeo posesión simple",
+            "tipo": "Narcomenudeo",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1994,
+            "porcentaje": 7.0,
+            "serie_mensual": [
+              178,
+              182,
+              208,
+              183,
+              189,
+              196,
+              222,
+              195,
+              150,
+              168,
+              123
+            ],
+            "modalidades": [
+              {
+                "nombre": "Narcomenudeo posesión simple",
+                "cantidad": 1994
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Lesiones dolosas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 1763,
+            "porcentaje": 6.2,
+            "serie_mensual": [
+              105,
+              128,
+              186,
+              157,
+              165,
+              221,
+              178,
+              159,
+              175,
+              144,
+              145
+            ],
+            "modalidades": [
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 1125
+              },
+              {
+                "nombre": "No especificado",
+                "cantidad": 444
+              },
+              {
+                "nombre": "Con arma blanca",
+                "cantidad": 127
+              },
+              {
+                "nombre": "Con arma de fuego",
+                "cantidad": 67
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Otros delitos del Fuero Común",
+            "tipo": "Otros delitos del Fuero Común",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1547,
+            "porcentaje": 5.5,
+            "serie_mensual": [
+              117,
+              143,
+              163,
+              134,
+              170,
+              129,
+              161,
+              153,
+              129,
+              133,
+              115
+            ],
+            "modalidades": [
+              {
+                "nombre": "Otros delitos del Fuero Común",
+                "cantidad": 1547
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Amenazas",
+            "tipo": "Amenazas",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1387,
+            "porcentaje": 4.9,
+            "serie_mensual": [
+              102,
+              109,
+              144,
+              136,
+              130,
+              150,
+              143,
+              129,
+              123,
+              111,
+              110
+            ],
+            "modalidades": [
+              {
+                "nombre": "Amenazas",
+                "cantidad": 1387
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Robo de vehículo automotor - Coche de 4 ruedas",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 1172,
+            "porcentaje": 4.1,
+            "serie_mensual": [
+              120,
+              92,
+              114,
+              111,
+              128,
+              105,
+              110,
+              126,
+              101,
+              91,
+              74
+            ],
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 1013
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 159
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 707,
+            "porcentaje": 2.5,
+            "serie_mensual": [
+              38,
+              40,
+              41,
+              58,
+              81,
+              70,
+              68,
+              91,
+              85,
+              70,
+              65
+            ],
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 599
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 108
+              }
+            ]
+          },
+          {
+            "puesto": 10,
+            "subtipo": "Abuso de confianza",
+            "tipo": "Abuso de confianza",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 673,
+            "porcentaje": 2.4,
+            "serie_mensual": [
+              37,
+              58,
+              77,
+              56,
+              52,
+              62,
+              72,
+              63,
+              59,
+              55,
+              82
+            ],
+            "modalidades": [
+              {
+                "nombre": "Abuso de confianza",
+                "cantidad": 673
+              }
+            ]
+          }
+        ]
+      },
+      "serie_total_mensual": [
+        {
+          "mes": "Enero",
+          "total": 2170
+        },
+        {
+          "mes": "Febrero",
+          "total": 2311
+        },
+        {
+          "mes": "Marzo",
+          "total": 2869
+        },
+        {
+          "mes": "Abril",
+          "total": 2559
+        },
+        {
+          "mes": "Mayo",
+          "total": 2768
+        },
+        {
+          "mes": "Junio",
+          "total": 2797
+        },
+        {
+          "mes": "Julio",
+          "total": 2857
+        },
+        {
+          "mes": "Agosto",
+          "total": 2792
+        },
+        {
+          "mes": "Septiembre",
+          "total": 2509
+        },
+        {
+          "mes": "Octubre",
+          "total": 2403
+        },
+        {
+          "mes": "Noviembre",
+          "total": 2313
+        }
+      ]
+    },
+    {
+      "clave": "08019",
+      "nombre": "Chihuahua",
+      "ultimo_mes": {
+        "total": 1512,
+        "total_mes_anterior": 1647,
+        "variacion_pct": -8.2,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 211,
+            "porcentaje": 14.0,
+            "mes_anterior": 267,
+            "variacion_pct": -21.0,
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 211
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Narcomenudeo posesión simple",
+            "tipo": "Narcomenudeo",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 192,
+            "porcentaje": 12.7,
+            "mes_anterior": 132,
+            "variacion_pct": 45.5,
+            "modalidades": [
+              {
+                "nombre": "Narcomenudeo posesión simple",
+                "cantidad": 192
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Lesiones dolosas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 171,
+            "porcentaje": 11.3,
+            "mes_anterior": 208,
+            "variacion_pct": -17.8,
+            "modalidades": [
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 159
+              },
+              {
+                "nombre": "Con arma blanca",
+                "cantidad": 7
+              },
+              {
+                "nombre": "Con arma de fuego",
+                "cantidad": 5
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 165,
+            "porcentaje": 10.9,
+            "mes_anterior": 168,
+            "variacion_pct": -1.8,
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 165
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 98,
+            "porcentaje": 6.5,
+            "mes_anterior": 55,
+            "variacion_pct": 78.2,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 84
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 14
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Otros delitos del Fuero Común",
+            "tipo": "Otros delitos del Fuero Común",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 71,
+            "porcentaje": 4.7,
+            "mes_anterior": 82,
+            "variacion_pct": -13.4,
+            "modalidades": [
+              {
+                "nombre": "Otros delitos del Fuero Común",
+                "cantidad": 71
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Fraude",
+            "tipo": "Fraude",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 64,
+            "porcentaje": 4.2,
+            "mes_anterior": 59,
+            "variacion_pct": 8.5,
+            "modalidades": [
+              {
+                "nombre": "Fraude",
+                "cantidad": 64
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Abuso de confianza",
+            "tipo": "Abuso de confianza",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 50,
+            "porcentaje": 3.3,
+            "mes_anterior": 54,
+            "variacion_pct": -7.4,
+            "modalidades": [
+              {
+                "nombre": "Abuso de confianza",
+                "cantidad": 50
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Lesiones culposas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 47,
+            "porcentaje": 3.1,
+            "mes_anterior": 41,
+            "variacion_pct": 14.6,
+            "modalidades": [
+              {
+                "nombre": "En accidente de tránsito",
+                "cantidad": 32
+              },
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 15
+              }
+            ]
+          },
+          {
+            "puesto": 10,
+            "subtipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "tipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 42,
+            "porcentaje": 2.8,
+            "mes_anterior": 66,
+            "variacion_pct": -36.4,
+            "modalidades": [
+              {
+                "nombre": "Incumplimiento de obligaciones de asistencia familiar",
+                "cantidad": 42
+              }
+            ]
+          }
+        ]
+      },
+      "acumulado": {
+        "total": 18235,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 3271,
+            "porcentaje": 17.9,
+            "serie_mensual": [
+              229,
+              252,
+              340,
+              326,
+              302,
+              348,
+              320,
+              351,
+              325,
+              267,
+              211
+            ],
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 3271
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Lesiones dolosas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 2137,
+            "porcentaje": 11.7,
+            "serie_mensual": [
+              179,
+              156,
+              199,
+              171,
+              198,
+              230,
+              209,
+              203,
+              213,
+              208,
+              171
+            ],
+            "modalidades": [
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 1611
+              },
+              {
+                "nombre": "No especificado",
+                "cantidad": 318
+              },
+              {
+                "nombre": "Con arma blanca",
+                "cantidad": 117
+              },
+              {
+                "nombre": "Con arma de fuego",
+                "cantidad": 91
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 1832,
+            "porcentaje": 10.0,
+            "serie_mensual": [
+              157,
+              139,
+              195,
+              163,
+              181,
+              194,
+              171,
+              166,
+              133,
+              168,
+              165
+            ],
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 1832
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Narcomenudeo posesión simple",
+            "tipo": "Narcomenudeo",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1779,
+            "porcentaje": 9.8,
+            "serie_mensual": [
+              128,
+              135,
+              150,
+              222,
+              169,
+              173,
+              193,
+              178,
+              107,
+              132,
+              192
+            ],
+            "modalidades": [
+              {
+                "nombre": "Narcomenudeo posesión simple",
+                "cantidad": 1779
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Otros delitos del Fuero Común",
+            "tipo": "Otros delitos del Fuero Común",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 942,
+            "porcentaje": 5.2,
+            "serie_mensual": [
+              70,
+              84,
+              83,
+              88,
+              82,
+              95,
+              95,
+              99,
+              93,
+              82,
+              71
+            ],
+            "modalidades": [
+              {
+                "nombre": "Otros delitos del Fuero Común",
+                "cantidad": 942
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 741,
+            "porcentaje": 4.1,
+            "serie_mensual": [
+              59,
+              50,
+              70,
+              51,
+              57,
+              65,
+              80,
+              88,
+              68,
+              55,
+              98
+            ],
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 627
+              },
+              {
+                "nombre": "Con violencia",
+                "cantidad": 114
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Fraude",
+            "tipo": "Fraude",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 690,
+            "porcentaje": 3.8,
+            "serie_mensual": [
+              82,
+              74,
+              74,
+              69,
+              42,
+              64,
+              44,
+              60,
+              58,
+              59,
+              64
+            ],
+            "modalidades": [
+              {
+                "nombre": "Fraude",
+                "cantidad": 690
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "tipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 652,
+            "porcentaje": 3.6,
+            "serie_mensual": [
+              63,
+              57,
+              58,
+              50,
+              63,
+              58,
+              59,
+              69,
+              67,
+              66,
+              42
+            ],
+            "modalidades": [
+              {
+                "nombre": "Incumplimiento de obligaciones de asistencia familiar",
+                "cantidad": 652
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Abuso de confianza",
+            "tipo": "Abuso de confianza",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 580,
+            "porcentaje": 3.2,
+            "serie_mensual": [
+              49,
+              40,
+              50,
+              63,
+              40,
+              51,
+              59,
+              60,
+              64,
+              54,
+              50
+            ],
+            "modalidades": [
+              {
+                "nombre": "Abuso de confianza",
+                "cantidad": 580
+              }
+            ]
+          },
+          {
+            "puesto": 10,
+            "subtipo": "Abuso sexual",
+            "tipo": "Abuso sexual",
+            "bien_juridico": "La libertad y la seguridad sexual",
+            "cantidad": 559,
+            "porcentaje": 3.1,
+            "serie_mensual": [
+              43,
+              53,
+              63,
+              32,
+              43,
+              63,
+              46,
+              70,
+              55,
+              53,
+              38
+            ],
+            "modalidades": [
+              {
+                "nombre": "Abuso sexual",
+                "cantidad": 559
+              }
+            ]
+          }
+        ]
+      },
+      "serie_total_mensual": [
+        {
+          "mes": "Enero",
+          "total": 1463
+        },
+        {
+          "mes": "Febrero",
+          "total": 1463
+        },
+        {
+          "mes": "Marzo",
+          "total": 1800
+        },
+        {
+          "mes": "Abril",
+          "total": 1727
+        },
+        {
+          "mes": "Mayo",
+          "total": 1632
+        },
+        {
+          "mes": "Junio",
+          "total": 1785
+        },
+        {
+          "mes": "Julio",
+          "total": 1735
+        },
+        {
+          "mes": "Agosto",
+          "total": 1821
+        },
+        {
+          "mes": "Septiembre",
+          "total": 1650
+        },
+        {
+          "mes": "Octubre",
+          "total": 1647
+        },
+        {
+          "mes": "Noviembre",
+          "total": 1512
+        }
+      ]
+    },
+    {
+      "clave": "08059",
+      "nombre": "San Francisco del Oro",
+      "ultimo_mes": {
+        "total": 13,
+        "total_mes_anterior": 8,
+        "variacion_pct": 62.5,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Robo de maquinaria - Cables, tubos y otros objetos destinados a servicios públicos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 3,
+            "porcentaje": 23.1,
+            "mes_anterior": 1,
+            "variacion_pct": 200.0,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 3
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Allanamiento de morada",
+            "tipo": "Allanamiento de morada",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 2,
+            "porcentaje": 15.4,
+            "mes_anterior": 1,
+            "variacion_pct": 100.0,
+            "modalidades": [
+              {
+                "nombre": "Allanamiento de morada",
+                "cantidad": 2
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 2,
+            "porcentaje": 15.4,
+            "mes_anterior": 3,
+            "variacion_pct": -33.3,
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 2
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Amenazas",
+            "tipo": "Amenazas",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 1,
+            "variacion_pct": 0.0,
+            "modalidades": [
+              {
+                "nombre": "Amenazas",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Contra el medio ambiente",
+            "tipo": "Contra el medio ambiente",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 0,
+            "variacion_pct": null,
+            "modalidades": [
+              {
+                "nombre": "Contra el medio ambiente",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 0,
+            "variacion_pct": null,
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Homicidio doloso",
+            "tipo": "Homicidio",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 0,
+            "variacion_pct": null,
+            "modalidades": [
+              {
+                "nombre": "Con arma de fuego",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 1,
+            "variacion_pct": 0.0,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Robo a casa habitación",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 1,
+            "porcentaje": 7.7,
+            "mes_anterior": 0,
+            "variacion_pct": null,
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 1
+              }
+            ]
+          }
+        ]
+      },
+      "acumulado": {
+        "total": 84,
+        "top_10": [
+          {
+            "puesto": 1,
+            "subtipo": "Violencia familiar",
+            "tipo": "Violencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 13,
+            "porcentaje": 15.5,
+            "serie_mensual": [
+              2,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              2,
+              1,
+              3,
+              2
+            ],
+            "modalidades": [
+              {
+                "nombre": "Violencia familiar",
+                "cantidad": 13
+              }
+            ]
+          },
+          {
+            "puesto": 2,
+            "subtipo": "Daño a la propiedad",
+            "tipo": "Daño a la propiedad",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 9,
+            "porcentaje": 10.7,
+            "serie_mensual": [
+              1,
+              0,
+              0,
+              0,
+              2,
+              1,
+              1,
+              1,
+              2,
+              0,
+              1
+            ],
+            "modalidades": [
+              {
+                "nombre": "Daño a la propiedad",
+                "cantidad": 9
+              }
+            ]
+          },
+          {
+            "puesto": 3,
+            "subtipo": "Otros robos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 9,
+            "porcentaje": 10.7,
+            "serie_mensual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              1,
+              1,
+              1
+            ],
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 9
+              }
+            ]
+          },
+          {
+            "puesto": 4,
+            "subtipo": "Amenazas",
+            "tipo": "Amenazas",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 8,
+            "porcentaje": 9.5,
+            "serie_mensual": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "modalidades": [
+              {
+                "nombre": "Amenazas",
+                "cantidad": 8
+              }
+            ]
+          },
+          {
+            "puesto": 5,
+            "subtipo": "Lesiones dolosas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 6,
+            "porcentaje": 7.1,
+            "serie_mensual": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              2,
+              1,
+              0,
+              0
+            ],
+            "modalidades": [
+              {
+                "nombre": "Con otro elemento",
+                "cantidad": 4
+              },
+              {
+                "nombre": "No especificado",
+                "cantidad": 2
+              }
+            ]
+          },
+          {
+            "puesto": 6,
+            "subtipo": "Fraude",
+            "tipo": "Fraude",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 5,
+            "porcentaje": 6.0,
+            "serie_mensual": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "modalidades": [
+              {
+                "nombre": "Fraude",
+                "cantidad": 5
+              }
+            ]
+          },
+          {
+            "puesto": 7,
+            "subtipo": "Allanamiento de morada",
+            "tipo": "Allanamiento de morada",
+            "bien_juridico": "Otros bienes jurídicos afectados (del fuero común)",
+            "cantidad": 4,
+            "porcentaje": 4.8,
+            "serie_mensual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "modalidades": [
+              {
+                "nombre": "Allanamiento de morada",
+                "cantidad": 4
+              }
+            ]
+          },
+          {
+            "puesto": 8,
+            "subtipo": "Lesiones culposas",
+            "tipo": "Lesiones",
+            "bien_juridico": "La vida y la Integridad corporal",
+            "cantidad": 4,
+            "porcentaje": 4.8,
+            "serie_mensual": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "modalidades": [
+              {
+                "nombre": "En accidente de tránsito",
+                "cantidad": 3
+              },
+              {
+                "nombre": "No especificado",
+                "cantidad": 1
+              }
+            ]
+          },
+          {
+            "puesto": 9,
+            "subtipo": "Robo de maquinaria - Cables, tubos y otros objetos destinados a servicios públicos",
+            "tipo": "Robo",
+            "bien_juridico": "El patrimonio",
+            "cantidad": 4,
+            "porcentaje": 4.8,
+            "serie_mensual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            "modalidades": [
+              {
+                "nombre": "Sin violencia",
+                "cantidad": 4
+              }
+            ]
+          },
+          {
+            "puesto": 10,
+            "subtipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "tipo": "Incumplimiento de obligaciones de asistencia familiar",
+            "bien_juridico": "La familia",
+            "cantidad": 3,
+            "porcentaje": 3.6,
+            "serie_mensual": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "modalidades": [
+              {
+                "nombre": "Incumplimiento de obligaciones de asistencia familiar",
+                "cantidad": 3
+              }
+            ]
+          }
+        ]
+      },
+      "serie_total_mensual": [
+        {
+          "mes": "Enero",
+          "total": 6
+        },
+        {
+          "mes": "Febrero",
+          "total": 3
+        },
+        {
+          "mes": "Marzo",
+          "total": 4
+        },
+        {
+          "mes": "Abril",
+          "total": 7
+        },
+        {
+          "mes": "Mayo",
+          "total": 7
+        },
+        {
+          "mes": "Junio",
+          "total": 7
+        },
+        {
+          "mes": "Julio",
+          "total": 5
+        },
+        {
+          "mes": "Agosto",
+          "total": 13
+        },
+        {
+          "mes": "Septiembre",
+          "total": 11
+        },
+        {
+          "mes": "Octubre",
+          "total": 8
+        },
+        {
+          "mes": "Noviembre",
+          "total": 13
+        }
+      ]
+    }
+  ]
+}
