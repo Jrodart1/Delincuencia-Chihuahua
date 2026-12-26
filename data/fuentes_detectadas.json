@@ -1,184 +1,136 @@
 {
-  "revisado_utc": "2026-12-26T19:56:44.185858+00:00",
-  "paginas": [
+  "revisado_utc": "2026-12-26T19:59:37.794818+00:00",
+  "enlace": {
+    "texto": "Enero - noviembre 2026 (Fuero común - Delitos). Incidencia delictiva municipal",
+    "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FRNID%2DDelitos%5FMunicipal%2D2026%2Dnov2026%2Ezip&parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&share=cQoCqUXh2IUhR6AOHkBwifNXEgUDJ56J4bgMWW1oCtyIZIlcHQ"
+  },
+  "estrategia_exitosa": "download_aspx_share",
+  "intentos": [
     {
-      "pagina": "https://www.gob.mx/sesnsp/acciones-y-programas/datos-abiertos-de-incidencia-delictiva",
       "status": 200,
-      "enlaces": [
-        {
-          "tipo": "descarga",
-          "texto": "Datos Abiertos",
-          "url": "https://www.datos.gob.mx/"
-        },
-        {
-          "tipo": "descarga",
-          "texto": "Datos",
-          "url": "https://datos.gob.mx/"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Metodología para el registro y clasificación de los delitos y las víctimas para fines estadísticos (Incidencia Delictiva",
-          "url": "https://www.gob.mx/sesnsp/articulos/nueva-metodologia-para-el-registro-y-clasificacion-de-los-delitos-y-las-victimas-para-fines-estadisticos"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Metodología, documentos y manuales de incidencia delictiva",
-          "url": "https://www.gob.mx/sesnsp/documentos/documentos-y-manuales-sobre-incidencia-delictiva?state=published"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Delitos). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FRNID%2DDelitos%5FEstatal%2D2026%2Dnov2026%2Ezip&amp;parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&amp;share=cQqe998SddkLSpOHhgErKffoEgUDq3RaVgwO80PWBRWotVyh9Q"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Víctimas). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FRNID%2DV%C3%ADctimas%5FEstatal%2D2026%2Dnov2026%2Ezip&amp;parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&amp;share=cQrsT1IkGoeKSrvr00QQn3aVEgUD9gIxT4JG73gR2Bl%5Fr%2DgxnQ"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Delitos). Incidencia delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FRNID%2DDelitos%5FMunicipal%2D2026%2Dnov2026%2Ezip&amp;parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&amp;share=cQoCqUXh2IUhR6AOHkBwifNXEgUDJ56J4bgMWW1oCtyIZIlcHQ"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Víctimas). Incidencia delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FRNID%2DV%C3%ADctimas%5FMunicipal%2D2026%2Dnov2026%2Ezip&amp;parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&amp;share=cQr8Ruo6s78oQaPoGk9vKTnXEgUDu1UQVgop273EDZAHrBZOpw"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Delitos). Tablero dinámico de Registro Nacional de Incidencia Delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:x:/g/personal/cni_sspc_gob_mx/cQoKDHifnYQ0SauoGPMuYhMEEgUD0cVQBcnXEyj0YtgUJc_PWw"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Enero - noviembre 2026 (Fuero común - Víctimas). Tablero dinámico de Registro Nacional de Incidencia Delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:x:/g/personal/cni_sspc_gob_mx/cQo4lyL8rjpFR7K2vKJI9NyQEgUDD5L1-ytoKXm9eDV_RkSARA"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2012 - 2026 (Fuero federal - Delitos). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/r/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA%2FFuero%5Ffederal%5F2012%2D2026%5Fnov2026%2Ezip&amp;parent=%2Fpersonal%2Fcni%5Fsspc%5Fgob%5Fmx%2FDocuments%2FID%2FDatos%20nov26%2D12%2D25%2FDA&amp;share=cQqDqdhA0sCKS6t3ZCM%5FDkF0EgUDMXLrH7rnphgA7%5F7SsCA4gg"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Manual metodológico del Registro Nacional de Incidencia Delictiva (RNID)",
-          "url": "https://www.gob.mx/cms/uploads/attachment/file/1058582/Manual_metodol_gico_RNID_V1.0_VF__2_.pdf"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Nota Metodológica: Comparación histórica de la incidencia delictiva Registro Nacional de Incidencia Delictiva (RNID)",
-          "url": "https://www.gob.mx/cms/uploads/attachment/file/1059821/Nota_metodol_gica_comparaci_n_hist_rica_RNID.pdf"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2015 - 2025 (Fuero Común - Delitos). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/IQB2R_oqafFBTbdF00KSq8bbAWlvhyHJ2bkZM_Ik-VfC48Q?e=Od8lWy"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2015 - 2025 (Fuero Común - Víctimas). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/IQCc5mMlEC7EQYm9Mod70eoIAc-w0P8HSNYvlVx4maxAqwA?e=0ajQau"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2015 - 2025 (Fuero Común - Delitos). Incidencia delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/IQBfN1HD00KeQ7arGKQ5jwPOAW_gHVzPC9wyW9zFv9QW4Us?e=dg4PAc"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2015 - 2025 (Fuero común - Delitos). Tablero dinámico de incidencia delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:x:/g/personal/cni_sspc_gob_mx/cQoIM4Ob9oTUR5V5hoD7bUVJEgUDqoYQbUX8RWFC_eBFPWjS-g"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Diccionario de datos incidencia delictiva metodología (2015 - 2025)",
-          "url": "https://sspcgob-my.sharepoint.com/:x:/g/personal/cni_sspc_gob_mx/Eft_H-La80NInrfnyRu9PCkBfyIyy-yr9hl8imxAyeLXMg?e=xvI38U"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "1997 - 2017 (Fuero común - Delitos). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/EVqzqp90BRRMkVmknJvCWRcBZCL2ME6-Q3Ypthcur0KBXA?e=lUwErQ"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2014 - 2017 (Fuero común - Víctimas). Incidencia delictiva estatal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/Ef8x1ebbwOFDhP_HDNA7-NMBeUlALsOkLguV9yIPw_pMoQ?e=dYTVqW"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "2011 - 2017 (Fuero común - Delitos). Incidencia delictiva municipal",
-          "url": "https://sspcgob-my.sharepoint.com/:u:/g/personal/cni_sspc_gob_mx/EZXvL6nyNkdMlFEAUhPTED8BlF_43JMIt6RP5SwSw5-zNg?e=QfWHi6"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Diccionarios de datos incidencia delictiva metodología (1997- 2017)",
-          "url": "https://sspcgob-my.sharepoint.com/:x:/g/personal/cni_sspc_gob_mx/EVsuPBW3QmBNskmQIgGmqbYBGt2IYn6FyjZCTiG3sMh1ZA?e=gnkQlX"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Información de incidencia delictiva nacional",
-          "url": "https://www.gob.mx/sesnsp/acciones-y-programas/informacion-de-incidencia-delictiva-nacional?state=published"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Reportes de incidencia del fuero común",
-          "url": "https://www.gob.mx/sesnsp/documentos/historico-de-incidencia-delictiva-del-fuero-comun?state=published"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Reportes de incidencia delictiva del fuero federal",
-          "url": "https://www.gob.mx/sesnsp/documentos/historico-de-incidencia-delictiva-del-fuero-federal?state=published"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Informe mensual de incidencia delictiva",
-          "url": "https://www.gob.mx/sesnsp/documentos/sintesis-de-la-estadistica-de-incidencia-delictiva-mensual-de-junio-2025?state=published"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Mapas de incidencia delictiva",
-          "url": "https://www.gob.mx/sesnsp/documentos/mapas-de-incidencia-delictiva?state=published"
-        }
-      ],
-      "error": null
+      "content_type": "text/html; charset=utf-8",
+      "url_final": "https://sspcgob-my.sharepoint.com/personal/cni_sspc_gob_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcni_sspc_gob_mx%2FDocuments%2FID%2FDatos%20nov26-12-25%2FDA%2FRNID-Delitos_Mun",
+      "es_zip": false,
+      "bytes": 0,
+      "muestra": "\r <!DOCTYPE html>\r <html lang=\"es-es\" dir=\"ltr\">\r <head><meta name=\"GENERATOR\" content=\"Microsoft SharePoint\" /><meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" /><meta http-equiv=\"X-UA-Compatible\" cont",
+      "estrategia": "download_1"
     },
     {
-      "pagina": "https://www.gob.mx/sesnsp",
       "status": 200,
-      "enlaces": [
-        {
-          "tipo": "descarga",
-          "texto": "Datos Abiertos",
-          "url": "https://www.datos.gob.mx/"
-        },
-        {
-          "tipo": "descarga",
-          "texto": "Datos",
-          "url": "https://datos.gob.mx/"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Reportes de víctimas de incidencia delictiva",
-          "url": "https://www.gob.mx/sesnsp/documentos/historico-de-victimas-y-unidades-robadas?idiom=es"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Informe mensual de incidencia delictiva",
-          "url": "https://www.gob.mx/sesnsp/documentos/sintesis-de-la-estadistica-de-incidencia-delictiva-mensual-de-junio-2025?idiom=es"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Reportes de incidencia del fuero común",
-          "url": "https://www.gob.mx/sesnsp/documentos/historico-de-incidencia-delictiva-del-fuero-comun?idiom=es"
-        },
-        {
-          "tipo": "pagina",
-          "texto": "Reportes de incidencia delictiva del fuero federal",
-          "url": "https://www.gob.mx/sesnsp/documentos/historico-de-incidencia-delictiva-del-fuero-federal?idiom=es"
-        }
-      ],
-      "error": null
+      "content_type": "application/x-zip-compressed",
+      "url_final": "https://sspcgob-my.sharepoint.com/personal/cni_sspc_gob_mx/_layouts/15/download.aspx?share=cQoCqUXh2IUhR6AOHkBwifNXEgUDJ56J4bgMWW1oCtyIZIlcHQ",
+      "es_zip": true,
+      "bytes": 2271991,
+      "muestra": "",
+      "estrategia": "download_aspx_share"
     }
-  ]
+  ],
+  "zip_info": {
+    "archivos": [
+      {
+        "nombre": "RNID-Delitos_Municipal-2026-nov2026.csv",
+        "bytes": 44422020
+      }
+    ],
+    "csv_info": {
+      "archivo": "RNID-Delitos_Municipal-2026-nov2026.csv",
+      "encoding": "utf-8-sig",
+      "delimitador": ",",
+      "total_filas": 286140,
+      "columnas": [
+        "Año",
+        "Clave_Ent",
+        "Entidad",
+        "Cve. Municipio",
+        "Municipio",
+        "Bien jurídico afectado",
+        "Tipo de delito",
+        "Subtipo de delito",
+        "Modalidad",
+        "Enero",
+        "Febrero",
+        "Marzo",
+        "Abril",
+        "Mayo",
+        "Junio",
+        "Julio",
+        "Agosto",
+        "Septiembre",
+        "Octubre",
+        "Noviembre",
+        "Diciembre"
+      ],
+      "primera_fila": [
+        "2026",
+        "01",
+        "Aguascalientes",
+        "1001",
+        "Aguascalientes",
+        "La vida y la Integridad corporal",
+        "Homicidio",
+        "Homicidio doloso",
+        "Con arma blanca",
+        "0",
+        "1",
+        "1",
+        "1",
+        "2",
+        "0",
+        "0",
+        "2",
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "ejemplos_san_francisco_del_oro": [
+        [
+          "2026",
+          "08",
+          "Chihuahua",
+          "8059",
+          "San Francisco del Oro",
+          "La vida y la Integridad corporal",
+          "Homicidio",
+          "Homicidio doloso",
+          "Con arma blanca",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2026",
+          "08",
+          "Chihuahua",
+          "8059",
+          "San Francisco del Oro",
+          "La vida y la Integridad corporal",
+          "Homicidio",
+          "Homicidio doloso",
+          "Con arma de fuego",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    }
+  }
 }
