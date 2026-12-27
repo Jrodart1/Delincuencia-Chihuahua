@@ -1,9 +1,0 @@
-{
-  "entidad": "Chihuahua",
-  "top_n": 10,
-  "municipios": [
-    { "clave": "08037", "nombre": "Juárez" },
-    { "clave": "08019", "nombre": "Chihuahua" },
-    { "clave": "08059", "nombre": "San Francisco del Oro" }
-  ]
-}
